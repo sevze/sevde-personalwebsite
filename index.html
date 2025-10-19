@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEVDE NUR ALTIN — Computer Engineering Student</title>
+  <meta name="description" content="A one-page personal website introducing SEVDE NUR ALTIN, a Computer Engineering student." />
+
+  <style>
+
+    :root{
+      --bg: hsl(88, 17%, 38%);           
+      --panel: #9aab7c;       
+      --text: #5a6042;        
+      --muted: #d4d6b7;        
+      --primary: #d4d6b7;      
+      --primary-soft: rgba(221, 221, 189, 0.15);
+      --border: #d4d6b7;
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+      --radius: 18px;
+
+      --avatar-url: url(5.jpg);
+    }
+
+    
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background:
+        var(--bg);
+      color:var(--text);
+    }
+    a{color:var(--primary); text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    
+    .container{width:min(1100px, 92%); margin-inline:auto}
+    .section{padding:72px 0}
+
+    
+    header{
+      position:sticky; top:0; z-index:20; backdrop-filter:saturate(140%) blur(8px);
+      background: linear-gradient(to bottom,  #2e3125 0%,  #363828 100%);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0}
+    .brand{display:flex; align-items:center; gap:12px}
+    .brand h1{font-size:18px; margin:0; color:var(--muted);}
+    .menu{display:flex; gap:18px; flex-wrap:wrap}
+    .menu a{padding:8px 12px; border-radius:10px; background:transparent; border:1px solid transparent}
+    .menu a:hover{background:var(--primary-soft); border-color: var(--border)}
+
+   
+    .hero{display:grid; grid-template-columns: 1.2fr 1fr; gap:28px; align-items:center}
+    .card{
+      background:linear-gradient(180deg, rgba(106,166,255,0.06), transparent 40%), var(--panel);
+      border:1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+      padding:26px;
+    }
+    .pill{display:inline-block; padding:6px 10px; border-radius:999px; background:var(--primary-soft); color:var(--text); border:1px solid var(--border); font-size:12px; letter-spacing:.3px}
+    .hero h2{font-size:40px; margin:14px 0 6px}
+    .sub{color:var(--muted); margin:0 0 18px}
+    .cta{display:flex; gap:12px; flex-wrap:wrap}
+    .btn{padding:10px 14px; border-radius:12px; border:1px solid var(--border); background:var(--panel); color:var(--text); cursor:pointer}
+    .btn.primary{background: linear-gradient(135deg, var(--primary), #b0c893); color:#5a6042; border:1px solid transparent}
+    .btn:hover{filter:brightness(1.05)}
+
+    .avatar{
+      width:220px; height:220px; border-radius:50%;
+      background-image: var(--avatar-url);
+      background-size:cover; background-position:center 33%;
+      border:4px solid #5a6042; outline: 2px solid rgb(82, 88, 57);
+      margin-inline:auto
+    }
+
+   
+    .grid{display:grid; grid-template-columns: repeat(3, 1fr); gap:24px}
+    .grid-2{display:grid; grid-template-columns: 1fr 1fr; gap:24px}
+    h3{margin:0 0 14px; font-size:22px}
+    p{color:var(--text); opacity:.95; line-height:1.6}
+
+    .list{display:grid; gap:10px}
+    .list .item{display:flex; align-items:center; gap:10px}
+    .dot{width:8px; height:8px; border-radius:50%; background:var(--primary); box-shadow:0 0 0 4px var(--primary-soft)}
+
+    .tags{display:flex; flex-wrap:wrap; gap:10px}
+    .tag{padding:6px 10px; border-radius:999px; border:1px solid var(--border); background:#2e3125; color:var(--muted); font-size:13px}
+
+    .meter{height:10px; background:#5a6042; border:1px solid var(--border); border-radius:999px; overflow:hidden}
+    .meter > span{display:block; height:100%; background:linear-gradient(90deg, var(--primary), #5a6042)}
+    
+   
+    form{display:grid; gap:12px}
+    input, textarea{
+      background:#d4d6b7; color:var(--text); border:1px solid var(--border); border-radius:12px; padding:12px 14px; font:inherit
+    }
+    textarea{min-height:120px; resize:vertical}
+
+    .footer{display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--muted); font-size:14px}
+
+    
+    @media (max-width: 900px){
+      .hero{grid-template-columns: 1fr}
+      .grid{grid-template-columns: 1fr}
+      .grid-2{grid-template-columns: 1fr}
+      .projects{grid-template-columns: 1fr}
+    }
+    #sendMessageSection .card{
+  width: 48.7%;              
+  margin: -60px 0 0 51%; 
+}
+
+
+@media (max-width: 900px){
+  #sendMessageSection .card{
+    width: 100%;
+    margin-top: 24px;
+  }
+}
+#contact a{
+  color: #5a6042;     
+  font-weight: 700;   
+}
+#contactForm input::placeholder,
+#contactForm textarea::placeholder{
+  color: #5a6042;  
+  opacity: 1;       
+}
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <h1>SEVDE NUR ALTIN <span style="color:var(--muted); font-weight:500">•</span> <span style="font-weight:500">Computer Engineering</span></h1>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section class="section container">
+    <div class="hero">
+      <div class="card">
+        <span class="pill">Hello! I'm</span>
+        <h2>SEVDE NUR ALTIN</h2>
+        <p class="sub">Computer Engineering Student</p>
+        <p>
+           I am a first-year Computer Engineering student
+          with a strong interest in <em>software development</em>, <em>algorithms</em>, and <em>user-friendly design</em>.
+          This one-page site is a quick overview of who I am and what I can do.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="card" style="text-align:center">
+        <div class="avatar" role="img" aria-label="Profile photo placeholder"></div>
+        <p class="sub" style="margin-top:14px"></p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section" aria-labelledby="about-title">
+    <div class="container grid">
+      <article class="card">
+        <h3 id="about-title">About Me</h3>
+        <p>
+          I got interested in technology when I realized how creativity and logic can work together
+        to build something useful. I enjoy solving logical problems, designing clean interfaces, building small/useful projects, teamwork
+        and contributing ideas.
+        </p>
+        <p>
+           Outside of coding, I like exploring new places, reading books, listening to music,
+        practicing yoga, and playing the guitar. My goal is to improve step by step,
+        both as a developer and as a person.
+        </p>
+        <div class="list" style="margin-top:10px">
+          <div class="item"><span class="dot"></span><span>Born in <strong>DÜZCE, TÜRKİYE</strong></span></div>
+          <div class="item"><span class="dot"></span><span>Currently studying at <strong>DÜZCE UNIVERSITY</strong></span></div>
+        </div>
+      </article>
+
+      <article id="education" class="card">
+        <h3>Education</h3>
+        <div class="list">
+          <div class="item"><span class="dot"></span>
+            <div>
+              <strong>Computer Engineering </strong> — <em>DÜZCE UNIVERSITY</em><br/>
+              <small>2025 – Present</small>
+            </div>
+          </div>
+          <div class="item"><span class="dot"></span>
+            <div>
+              <strong>DÜZCE SCIENCE HIGH SCHOOL</strong><br/>
+              <small>Graduated: 2024</small>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="skills" class="card">
+        <h3>Skills</h3>
+        <p class="sub"></p>
+        <div class="tags" style="margin-bottom:10px">
+          <span class="tag">C</span>
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="list">
+          <div class="item"><span class="dot"></span>
+            <div>
+              <strong>Problem Solving </strong><br/>
+            </div>
+          </div>
+          <div class="item"><span class="dot"></span>
+            <div>
+              <strong>Teamwork</strong><br/>
+            </div>
+          </div>
+          <div class="item"><span class="dot"></span>
+            <div>
+              <strong>Communication</strong><br/>
+            </div>
+          </div>
+          <div class="item"><span class="dot"></span>
+            <div>
+              <strong>Adaptability</strong><br/>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <div class="container grid-2">
+      <article class="card">
+        <h3>Tools & Technologies</h3>
+        <div class="tags">
+          <span class="tag">Git & GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Linux Basics</span>
+          <span class="tag">Markdown</span>
+          <span class="tag">OOP Basics</span>
+    </div>
+    </article>
+
+    <article id="contact" class="card">
+        <h3>Contact</h3>
+        <p class="sub">Feel free to reach out for collaboration or questions.</p>
+        <ul class="list" style="margin:0; padding:0; list-style:none">
+          <li class="item"><span class="dot"></span><span>Email: <a href="mailto:altinsevdenur714@gmail.com">altinsevdenur714@gmail.com</a></span></li>
+          <li class="item"><span class="dot"></span><span>Phone: +90 536 876 71 81</span></li>
+          <li class="item"><span class="dot"></span><span>City: DÜZCE, TÜRKİYE</span></li>
+        </ul>
+  </article>
+</div>
+</section>
+<section id="sendMessageSection" class="section">
+  <div class="container">
+    <article class="card">
+      <h3>Send a Message</h3>
+      <form id="contactForm" style="margin-top:16px">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="formStatus" style="font-size:14px;margin:0;"></p>
+      </form>
+    </article>
+  </div>
+</section>
+
+
+  
+  <footer class="section" style="padding-top:24px">
+    <div class="container footer">
+      <div>© <span id="year"></span> SEVDE NUR ALTIN. All rights reserved.</div>
+      <div><a href="#top" id="backToTop">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <script>
+   
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('backToTop').addEventListener('click', function(e){
+      e.preventDefault(); window.scrollTo({top:0, behavior:'smooth'});
+    });
+    const form = document.getElementById('contactForm');
+const status = document.getElementById('formStatus');
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = form.name.value.trim();
+  const email = form.email.value.trim();
+  const message = form.message.value.trim();
+
+  if(!name || !email || !message){
+    status.textContent = 'Please fill out all fields.';
+    status.style.color = '#ffb3b3';
+    return;
+  }
+
+  status.textContent = 'Thanks, ' + name + '! Your message has been recorded (demo).';
+  status.style.color = '#5a6042';
+  form.reset();
+});
+  </script>
+</body>
+</html>
